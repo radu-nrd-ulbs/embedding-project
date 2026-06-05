@@ -1,0 +1,6 @@
+../Core/Src/i2c_project.c:13:6:I2C_Project_Init	16	static
+../Core/Src/i2c_project.c:25:6:I2C_Project_Toggle_Current_Led_State	16	static
+../Core/Src/i2c_project.c:33:6:I2C_Project_Toggle_Target_Led_State	16	static
+../Core/Src/i2c_project.c:41:6:I2C_Project_Build_Command_Toggle_Led	16	static
+../Core/Src/i2c_project.c:60:6:I2C_Project_Build_Command_Ask_To_Read_Status_Reg	24	static
+../Core/Src/i2c_project.c:66:6:I2C_Project_Build_Command_Read_From_Slave	16	static

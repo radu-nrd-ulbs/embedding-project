@@ -1,0 +1,4 @@
+../Core/Src/i2c_slave.c:12:6:I2C_Slave_Init	16	static
+../Core/Src/i2c_slave.c:25:6:I2C_Slave_Handle_Address_Match	24	static
+../Core/Src/i2c_slave.c:46:6:I2C_Slave_Process_Received_Data	24	static
+../Core/Src/i2c_slave.c:69:6:I2C_Slave_Acknowledge_Transmit_Complete	16	static
